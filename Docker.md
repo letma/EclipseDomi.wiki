@@ -12,21 +12,6 @@ https://docs.docker.com/engine/install/ubuntu/
 
 https://docs.docker.com/compose/install/
 
-## 1 Danach ins Projektverzeichnis, bei mir "D:\Code\253\docker"
-Docker initialisieren (lädt linuxkernel, usw)
-```
-sudo ./createDocker.sh
-```
-Danach können mit 
-```
-sudo docker image ls
-```
-alle erstellten images aufgelistet werden und mit 
-```
-sudo docker container list -a
-```
-der status jedes containers abgefragt werden.
-
 ## Optional - Benutzer zur Gruppe "docker" hinzufügen
 **_!!!!!_**
 **_Bei sudo usermod -a -G docker <username> unbedingt -a UND -G in den command schreiben, sonst werden die Gruppen nicht hinzugefügt, sondern überschrieben_**
@@ -46,6 +31,21 @@ Nach dem Neustart dann mit
 groups
 ```
 alle zugeordneten Gruppen anzeigen lassen, hier sollte "docker" dabei sein.
+
+## 1 Danach ins Projektverzeichnis, bei mir "D:\Code\253\docker"
+Docker initialisieren (lädt linuxkernel, usw)
+```
+sudo ./createDocker.sh
+```
+Danach können mit 
+```
+sudo docker image ls
+```
+alle erstellten images aufgelistet werden und mit 
+```
+sudo docker container list -a
+```
+der status jedes containers abgefragt werden.
 
 ## 2 Build und execute
 Jetzt tipseln wir an unserem Programm und möchten die Änderungen compilieren und den Server/Client ausführen:
