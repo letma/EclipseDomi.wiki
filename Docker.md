@@ -27,6 +27,26 @@ sudo docker container list -a
 ```
 der status jedes containers abgefragt werden.
 
+## Optional - Benutzer zur Gruppe "docker" hinzufügen
+**_!!!!!_**
+**_Bei sudo usermod -a -G docker <username> unbedingt -a UND -G in den command schreiben, sonst werden die Gruppen nicht hinzugefügt, sondern überschrieben_**
+**_!!!!!_**
+
+Mit
+```
+sudo usermod -a -G docker <username>
+```
+den Benutzer zur Gruppe docker hinzufügen, somit erspart man sich das sudo vor jedem Befehl.
+Danach, reboot
+```
+reboot
+```
+Nach dem Neustart dann mit
+```
+groups
+```
+alle zugeordneten Gruppen anzeigen lassen, hier sollte "docker" dabei sein.
+
 ## 2 Build und execute
 Jetzt tipseln wir an unserem Programm und möchten die Änderungen compilieren und den Server/Client ausführen:
 ```
