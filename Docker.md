@@ -42,6 +42,17 @@ sudo ./client.sh
 ```
 den Client starten
 
+## 3 Container Stoppen
+Mit 
+```
+sudo docker container list -a
+```
+den Namen des Containers rausfinden und zum Beispiel mit 
+```
+sudo docker stop oop2-server
+```
+den Server Container stoppen.
+
 ## When shit hits the fan
 Mit
 ```
